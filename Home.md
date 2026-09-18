@@ -22,7 +22,7 @@ MetaLens; Chrome, Edge ve Brave için bir tarayıcı eklentisidir. Açtığın r
 
 | Sayfa | İçerik |
 |---|---|
-| [Özellik Turu](Ozellik-Turu) | Beş ana ekran, ne gösterdikleri ve nasıl kullanılacakları |
+| [Özellik Turu](Özellik-Turu) | Beş ana ekran, ne gösterdikleri ve nasıl kullanılacakları |
 | [Kurulum](Kurulum) | Sürüm zip'inden kurulum, izinler, güncelleme |
 | [SSS](SSS) | Sık sorulanlar: görünmeyen metadata, gizlilik, temizleme sınırları |
 

@@ -1,4 +1,4 @@
-[Türkçe](Ozellik-Turu)
+[Türkçe](Özellik-Turu)
 
 ## 1. A live panel on every image, PDF and video tab
 

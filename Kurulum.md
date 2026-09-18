@@ -32,4 +32,4 @@ Yeni zip'i indir, klasörün içeriğini değiştir, ardından eklentiler sayfas
 
 ---
 
-Sonraki: [Özellik Turu](Ozellik-Turu) · [SSS](SSS)
+Sonraki: [Özellik Turu](Özellik-Turu) · [SSS](SSS)

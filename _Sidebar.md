@@ -8,7 +8,7 @@
 
 **Türkçe**
 - [Ana sayfa](Home#türkçe)
-- [Özellik Turu](Ozellik-Turu)
+- [Özellik Turu](Özellik-Turu)
 - [Kurulum](Kurulum)
 - [SSS](SSS)
 

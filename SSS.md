@@ -26,4 +26,4 @@ Belge bilgisi ve XMP metadata'sı silinir. PDF'in içine yerleştirilmiş resiml
 
 ---
 
-Geri: [Ana sayfa](Home) · [Özellik Turu](Ozellik-Turu)
+Geri: [Ana sayfa](Home) · [Özellik Turu](Özellik-Turu)
